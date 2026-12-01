@@ -2,7 +2,8 @@
   "name": "olena",
   "displayName": "Olena",
   "description": "Light and dark color themes with a lilac undertone.",
-  "version": "0.1.0",
+  "icon": "./src/images/icon.png",
+  "version": "0.3.0",
   "publisher": "ruby-ryna",
   "license": "MIT",
   "engines": {
