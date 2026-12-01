@@ -1,0 +1,9 @@
+src/
+scripts/
+samples/
+preview/
+DECISIONS.md
+.gitignore
+node_modules/
+*.vsix
+.github/

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!-- Шапка каталога: пример разметки для темы Olena -->
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Olena &mdash; каталог</title>
+    <link rel="stylesheet" href="/assets/app.css" />
+  </head>
+  <body class="page page--catalog" data-theme="light">
+    <header id="top" class="page__header">
+      <h1 class="page__title">Каталог&nbsp;товаров</h1>
+      <nav aria-label="Главная навигация">
+        <ul>
+          <li><a href="/new" target="_blank" rel="noopener">Новинки</a></li>
+          <li><a href="/sale" class="link link--accent">Скидки</a></li>
+          <li><a href="/about" hidden>О нас</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Карточка товара: атрибуты, entity, числа -->
+      <article class="card" data-id="1042" data-price="1299.50">
+        <img src="/img/item-1042.jpg" alt="Товар" width="320" height="320" />
+        <h2 class="card__title">Кресло&nbsp;&laquo;Олена&raquo;</h2>
+        <p class="card__lead">
+          Лёгкое кресло с обивкой цвета <em>лаванда</em>. Скидка 15%.
+        </p>
+        <button type="button" class="btn btn--primary" disabled>
+          Купить за 1&nbsp;299&nbsp;&#8381;
+        </button>
+      </article>
+    </main>
+
+    <footer class="page__footer">
+      <p>&copy; 2026 Olena</p>
+    </footer>
+
+    <script src="/assets/app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "name": "olena",
+  "displayName": "Olena",
+  "description": "Light and dark color themes with a lilac undertone.",
+  "version": "0.1.0",
+  "publisher": "ruby-ryna",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "light",
+    "dark",
+    "lilac",
+    "purple"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ruby-ryna/olena"
+  },
+  "bugs": {
+    "url": "https://github.com/ruby-ryna/olena/issues"
+  },
+  "homepage": "https://github.com/ruby-ryna/olena#readme",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Olena Light",
+        "uiTheme": "vs",
+        "path": "./themes/olena-light-color-theme.json"
+      },
+      {
+        "label": "Olena Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/olena-dark-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node src/build.js",
+    "validate": "node scripts/validate.js",
+    "contrast": "node scripts/check-contrast.js",
+    "preview": "node scripts/preview.js",
+    "check": "npm run build && npm run validate && npm run contrast",
+    "package": "npx @vscode/vsce package"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1",
+    "shiki": "^4.6.0"
+  }
+}
