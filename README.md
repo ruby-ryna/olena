@@ -33,7 +33,7 @@ The OLENA THEME is available in two versions: Dark and Light. It’s a light and
 
 There is a vast array of themes available for VS Code and other IDEs and code editors. However, dark themes are now the standard. Yet they come with many issues, especially for front-end development. The main one is constantly switching between a light browser and a dark IDE. Existing light themes are often created as derivatives of the main dark theme. Because of this, many colors in them work well on a dark background but don’t work on a light one. The contrast issue is particularly severe for light themes.
 
-## Особенности
+## Features
 
 Our OLENA theme was designed from light to dark. Creating a light theme is more challenging than a dark one because, subjectively, light on a dark background appears more contrasting to the eye than dark on a light background—especially if the dark elements are narrow, as is the case with standard fonts. We also chose not to use an extremely limited color palette. Essentially, the theme uses all colors that have sufficient contrast against a light background on their own. 
 
